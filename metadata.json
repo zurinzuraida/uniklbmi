@@ -1,0 +1,6 @@
+{
+  "name": "SolarDesa",
+  "description": "Smart solar microgrid monitoring, monsoon energy forecasting, priority load management, and village operator assistant for Kg. Sapulut, Sabah.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
